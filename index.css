@@ -1,0 +1,150 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana,
+    sans-serif;
+    background-color: #1b232e;
+    background-size: cover;
+    color: white;
+}
+#heading1
+{
+    margin-top: 50px;
+    margin-left: 40px;
+    margin-bottom: 1px;
+    font-weight: bold;
+    border: none;
+}
+#heading2
+{
+    margin-left: 40px;
+    margin-top: 1px;
+    border: none;
+    font-weight: bold;
+    color: #4ed282;
+    margin-bottom: 1px;
+}
+#message
+{
+    margin-left: 40px;
+    margin-top: 3px;
+}
+#passwordbtn{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana,
+    sans-serif;
+    background-color: #11af74;
+    padding: 7px 9px;
+    border-radius: 3px;
+    color: white;
+    border: none;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    font-weight: lighter;
+}
+#passwordbtn:hover{
+    background-color: #07442e;
+}
+#password1, #password2
+{
+    word-break: break-all;
+    overflow-wrap: normal;
+    font-size: small;
+    color: #11af74;
+    text-align: center;
+    width: 260px;
+    min-height: 20px;
+    border-radius: 3px;
+    background-color: #212e3f;
+    padding: 6px 8px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#passwords {
+    margin-left: 40px;
+    width: fit-content;
+    border-top: 2px solid #212e3f;
+    border-radius: 3px;
+    display: flex;
+    gap: 20px;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+#regeneratebtn
+{
+    margin-top: 5px;
+    font-size: x-large;
+    background-color: #1b232e;
+    border: none;
+}
+#regeneratebtn:hover{
+    color: grey;
+}
+#btn
+{
+    align-items: center;
+}
+button{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana,
+    sans-serif;
+    background-color: #11af74;
+    padding: 7px 9px;
+    border-radius: 3px;
+    color: white;
+    border: none;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    font-weight: lighter;
+}
+button:hover{
+    background-color: #07442e;
+}
+#nonnum, #nonchar, #nonboth{
+    width: 130px;
+}
+#passwordLengthText{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: medium;
+    border: none;
+    font-weight: lighter;
+}
+#passwordLength{
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: lighter;
+}
+#completeLength
+{
+    margin-left: 40px;
+    background-color: #212e3f;
+    width: 310px;
+    text-align: center;
+    padding: 5px 7px;
+    border: none;
+    border-radius: 3px;
+}
+.passwordBox{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.passwordBox button{
+    margin: 0;
+    padding: 6px 10px;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+.copy-icon{
+    width: 18px;
+    height: 18px;
+    border: none;
+}
+#lable{
+    margin-left: 40px;
+    margin-top: 10px;
+    display: flex;
+    gap: 20px;
+}
